@@ -286,11 +286,11 @@ inventory-management-appsheet/
 
 ---
 
-## 👤 Author
+## 👤 Author : Surajudeen Tunji Ologun
 
-Built as a capstone portfolio project for the **Data Analyst role at ERP Launchpad**.
+Built as a capstone portfolio project.
 
-Demonstrates proficiency in:
+Project Demonstrates proficiency in:
 - ✅ Google Workspace tools — Sheets, AppSheet, Apps Script, Looker Studio
 - ✅ Advanced spreadsheet formulas — SUMIFS, VLOOKUP, IF, IFERROR
 - ✅ No-code app development with AppSheet

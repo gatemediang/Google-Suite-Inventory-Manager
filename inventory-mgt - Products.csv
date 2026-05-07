@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,SupplierID,Unit,ReorderLevel,CurrentStock,UnitCost,StockStatus,SupplierName
+P001,Wireless Mouse,Electronics,S001,pcs,10,45,12.5,OK,TechZone Ltd
+P002,USB-C Hub,Electronics,S001,pcs,5,8,22,OK,TechZone Ltd
+P003,Office Chair,Furniture,S002,pcs,3,12,180,OK,FurniCo UK
+P004,A4 Paper Ream,Stationery,S003,ream,20,60,4.5,OK,OfficeSuppliesHub
+P005,Blue Pen Box,Stationery,S003,box,15,30,3.2,OK,OfficeSuppliesHub
+P006,Standing Desk,Furniture,S002,pcs,2,5,350,OK,FurniCo UK
+P007,Webcam HD,Electronics,S001,pcs,8,3,45,LOW STOCK,TechZone Ltd
+P008,Stapler,Stationery,S003,pcs,10,22,8.75,OK,OfficeSuppliesHub

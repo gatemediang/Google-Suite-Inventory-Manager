@@ -23,7 +23,7 @@ function checkLowStock() {
     var body = 'The following products are low on stock:\n\n';
     body += lowStockItems.join('\n');
     body += '\n\nPlease log into the Inventory App to raise purchase orders.';
-    MailApp.sendEmail(Session.getActiveUser().getEmail(), subject, body);
+    MailApp.sendEmail("[manager@company.com](mailto:manager@company.com)", subject, body);
     Logger.log('Alert sent!');
   } else {
     Logger.log('All stock levels OK.');
